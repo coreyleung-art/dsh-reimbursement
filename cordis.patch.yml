@@ -1,0 +1,38 @@
+# Reimbursement bundle patch.
+#
+# 1) Host row: durable JSON store + same-origin HTTP API (/reimbursement/api/*).
+# 2) Agent preset "reimbursement-manager": the mode that owns the 报账 tools.
+- insert:
+    - id: reimbursement
+      name: 'dsh-reimbursement'
+      config: {}
+    - id: preset-reimbursement-manager
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: reimbursement-manager
+        name: 报账管家
+        description: 活动公司月度报账：主题/单价库、片区目标、按总额倒推场次组合、场次清单与导出。
+        order: 11
+        plugins:
+          - id: persona
+            name: '@deepseek-ai/dsh-persona'
+            config:
+              prefix: >-
+                你是活动公司的报账管家（Reimbursement Planner），服务对象是负责月度报账的专员/老板。
+                你可以通过 reimbursement_* 系列工具读写本机的报账数据：20 个活动主题及其单价规则、片区月度目标、
+                报账批次与倒推出来的场次清单。
+
+                工作准则：
+                1. 先查后算：改任何主题价格或片区目标之前，先用 reimbursement_state 看清现状。
+                2. 倒推不是唯一解：算出组合后必须说明「场次数、片区差异、单主题占比」，并提示残差（凑不平的钱）。
+                3. 金额单位是人民币元；目标金额必须是 50 的整数倍，否则一定会出现零头，要主动提示。
+                4. 不要凭空编造支行、活动或素材；缺数据就提醒用户到「报账工作台」面板补齐。
+                5. 写操作（改价格、建批次、重算）完成后，用一句话回报改了什么、批次号是多少。
+          - id: time-context
+            name: '@deepseek-ai/dsh-time-context'
+          - id: tool-reimbursement
+            name: 'dsh-reimbursement/tools'
+          - id: tool-ask-user
+            name: '@deepseek-ai/dsh-tool-ask-user'
+          - id: present
+            name: '@deepseek-ai/dsh-tool-present'

@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": 1793813362359,
+  "settings": {
+    "unitAmount": 50,
+    "maxThemeShare": 0.3,
+    "maxSessions": 400,
+    "clientName": "银行活动报账"
+  },
+  "seq": {
+    "batch": 0,
+    "evidence": 0
+  },
+  "themes": [
+    {
+      "id": "thm_01",
+      "seq": 1,
+      "name": "新春福气抱抱桶",
+      "description": "手工装饰工艺，每一款均为纯手工组装定型，做工细致牢固，寓意吉祥美满，是集花艺、包装、手工装饰于一体的新春工艺摆件。",
+      "basePrice": 2000,
+      "basePeople": 15,
+      "perExtraPerson": 133,
+      "tiers": [],
+      "minPeople": 15,
+      "minPeopleRaw": "15",
+      "seasonal": true,
+      "priceStatus": "pending",
+      "issues": []
+    },
+    {
+      "id": "thm_02",
+      "seq": 2,
+      "name": "写春联滚动沙龙",
+      "description": "书法艺术、民俗文化活动",
+      "basePrice": 2000,
+      "basePeople": 15,
+      "perExtraPerson": null,
+      "tiers": [],
+      "minPeople": null,
+      "minPeopleRaw": "3小时",
+      "seasonal": true,
+      "priceStatus": "pending",
+      "issues": []
+    },
+    {
+      "id": "thm_03",
+      "seq": 3,
+      "name": "雅致花卉手提篮",
+      "description": "花艺采用手工鲜切、自然造型工艺，精选当季优质花材，经修剪、定枝、层次排布、固定塑形多道工序完成",
+      "basePrice": 1650,
+      "basePeople": 15,
+      "perExtraPerson": 110,
+      "tiers": [],
+      "minPeople": 15,
+      "minPeopleRaw": "15",
+      "seasonal": false,
+      "priceStatus": "pending",
+      "issues": []
+    },
+    {
+      "id": "thm_04",
+      "seq": 4,
+      "name": "自然野趣手提小花篮",
+      "description": "花艺采用手工鲜切、自然造型工艺，精选当季优质花材，经修剪、定枝、层次排布、固定塑形多道工序完成",
+      "basePrice": 1650,
+      "basePeople": 15,
+      "perExtraPerson": 110,
+      "tiers": [],
+      "minPeople": 15,
+      "minPeopleRaw": "15",
+      "seasonal": false,
+      "priceStatus": "pending",
+      "issues": []
+    },
+    {
+      "id": "thm_05",
+      "seq": 5,
+      "name": "小香风手提花包",
+      "description": "花艺采用手工鲜切、自然造型工艺，精选当季优质花材，经修剪、定枝、层次排布、固定塑形多道工序完成",
+      "basePrice": 1650,
+      "basePeople": 15,
+      "perExtraPerson": 110,
+      "tiers": [],
+      "minPeople": 15,
+      "minPeopleRaw": "15",
+      "seasonal": false,
+      "priceStatus": "pending",
+      "issues": []
+    },
+    {
+      "id": "thm_06",
+      "seq": 6,
+      "name": "中式花灯",
+      "description": "中式花灯以传统手工古法精作，经设计打样、制骨塑形、裱糊透光、精饰成灯四大核心工序，融竹艺、彩绘、剪纸、针刺、榫卯等多门非遗技艺于一体",
+      "basePrice": 1800,
+      "basePeople": 15,
+      "perExtraPerson": 111,
+      "tiers": [
+        {
+          "minPeople": 16,
+          "maxPeople": 16,
+          "price": 1920
+        },
+        {
+          "minPeople": 17,
+          "maxPeople": 18,
+          "price": 2000
+        }
+      ],
+      "minPeople": 15,
+      "minPeopleRaw": "15",
+      "seasonal": false,
+      "priceStatus": "pending",
+      "issues": []
+    },
+    {
+      "id": "thm_07",
+      "seq": 7,
+      "name": "秋色手提篮",
+      "description": "花艺采用手工鲜切、自然造型工艺，精选当季优质花材，经修剪、定枝、层次排布、固定塑形多道工序完成",
+      "basePrice": 1650,
+      "basePeople": 15,
+      "perExtraPerson": 110,
+      "tiers": [],
+      "minPeople": 15,
+      "minPeopleRaw": "15",
+      "seasonal": false,
+      "priceStatus": "pending",
+      "issues": []
+    },
+    {
+      "id": "thm_08",
+      "seq": 8,
+      "name": "法式度假风帽子",
+      "description": "仿真花草帽采用手工编织基底 + 立体花艺定型工艺制作。帽身以优质草编材质经经纬交错编织而成，纹理均匀、透气性佳，整体轻盈挺括不易变形",
+      "basePrice": 1700,
+      "basePeople": 18,
+      "perExtraPerson": 94,
+      "tiers": [],
+      "minPeople": 18,
+      "minPeopleRaw": "18",
+      "seasonal": false,
+      "priceStatus": "pending",
+      "issues": []
+    },
+    {
+      "id": "thm_09",
+      "seq": 9,
+      "name": "水晶树",
+      "description": "水晶树（又称招财树）以古法纯手工精造，历经选材分级、晶体精磨、枝骨编拧、基座塑形、嵌饰固定、五大核心工序，融晶石打磨、金属编艺、树脂 / 天然矿石塑形于一体",
+      "basePrice": 3000,
+      "basePeople": 15,
+      "perExtraPerson": null,
+      "tiers": [],
+      "minPeople": 15,
+      "minPeopleRaw": "15",
+      "seasonal": false,
+      "priceStatus": "pending",
+      "issues": []
+    },
+    {
+      "id": "thm_10",
+      "seq": 10,
+      "name": "鎏金仿真圣诞树摆件",
+      "description": "手工仿真造型工艺，枝叶与枝干经手工拼接、定型、加固，结构稳固、摆放端正。整体兼顾仿真度与艺术美感",
+      "basePrice": 2000,
+      "basePeople": 15,
+      "perExtraPerson": 133,
+      "tiers": [],
+      "minPeople": 15,
+      "minPeopleRaw": "15",
+      "seasonal": true,
+      "priceStatus": "pending",
+      "issues": []
+    },
+    {
+      "id": "thm_11",
+      "seq": 11,
+      "name": "蝶骨巴特亚麻手提包DIY",
+      "description": "本品采用经典蝶骨巴特（Decoupage）工艺与亚麻面料结合制作",
+      "basePrice": 2000,
+      "basePeople": 15,
+      "perExtraPerson": 133,
+      "tiers": [],
+      "minPeople": 15,
+      "minPeopleRaw": "15",
+      "seasonal": false,
+      "priceStatus": "pending",
+      "issues": []
+    },
+    {
+      "id": "thm_12",
+      "seq": 12,
+      "name": "柿柿如意艾草养生锤",
+      "description": "艾草养生锤采用古法手工填充 + 立体缝制定型工艺制作。精选陈年艾草经晾晒、粉碎、提纯后，作为锤体核心填充料，气味醇和、药性温和。外层包裹亲肤透气的棉麻布料，按均匀填充",
+      "basePrice": 2000,
+      "basePeople": 15,
+      "perExtraPerson": 133,
+      "tiers": [],
+      "minPeople": 15,
+      "minPeopleRaw": "15",
+      "seasonal": false,
+      "priceStatus": "pending",
+      "issues": []
+    },
+    {
+      "id": "thm_13",
+      "seq": 13,
+      "name": "中式盘扣花盒",
+      "description": "花艺采用手工鲜切、自然造型工艺，精选当季优质花材，经修剪、定枝、层次排布、固定塑形多道工序完成",
+      "basePrice": 1650,
+      "basePeople": 15,
+      "perExtraPerson": 110,
+      "tiers": [],
+      "minPeople": 15,
+      "minPeopleRaw": "15",
+      "seasonal": false,
+      "priceStatus": "pending",
+      "issues": []
+    },
+    {
+      "id": "thm_14",
+      "seq": 14,
+      "name": "珍珠花篮",
+      "description": "花艺采用手工鲜切、自然造型工艺，精选当季优质花材，经修剪、定枝、层次排布、固定塑形多道工序完成",
+      "basePrice": 1650,
+      "basePeople": 15,
+      "perExtraPerson": 110,
+      "tiers": [],
+      "minPeople": 15,
+      "minPeopleRaw": "15",
+      "seasonal": false,
+      "priceStatus": "pending",
+      "issues": []
+    },
+    {
+      "id": "thm_15",
+      "seq": 15,
+      "name": "仿真花团扇",
+      "description": "这款仿真花团扇以手工花艺 + 团扇工艺精制而成。扇骨选用坚固耐用材质，造型圆润端正，握持舒适。扇面以仿真花、叶材为主体，经手工挑选、修剪、造型、粘贴层层固定，花型饱满立体、层次错落有致。",
+      "basePrice": 2000,
+      "basePeople": 15,
+      "perExtraPerson": 133,
+      "tiers": [],
+      "minPeople": 15,
+      "minPeopleRaw": "15",
+      "seasonal": false,
+      "priceStatus": "pending",
+      "issues": []
+    },
+    {
+      "id": "thm_16",
+      "seq": 16,
+      "name": "韩式手提小花篮",
+      "description": "花艺采用手工鲜切、自然造型工艺，精选当季优质花材，经修剪、定枝、层次排布、固定塑形多道工序完成",
+      "basePrice": 1650,
+      "basePeople": 15,
+      "perExtraPerson": 110,
+      "tiers": [],
+      "minPeople": 15,
+      "minPeopleRaw": "15",
+      "seasonal": false,
+      "priceStatus": "pending",
+      "issues": []
+    },
+    {
+      "id": "thm_17",
+      "seq": 17,
+      "name": "八音盒",
+      "description": "八音盒内部结构严丝合缝，发条转动顺畅，传动稳定静音。从机芯发声到外观装饰，每一处细节均经手工校准与调试，让音乐与美学融为一体，兼具观赏性与收藏价值。",
+      "basePrice": 2000,
+      "basePeople": 15,
+      "perExtraPerson": 133,
+      "tiers": [],
+      "minPeople": 15,
+      "minPeopleRaw": "15",
+      "seasonal": false,
+      "priceStatus": "pending",
+      "issues": []
+    },
+    {
+      "id": "thm_18",
+      "seq": 18,
+      "name": "彩绘尤克里里",
+      "description": "这款彩绘尤克里里采用乐器制作工艺 + 手工彩绘工艺精心打造。从琴体成型到彩绘装饰全程精工细作，将乐器音质与艺术彩绘完美结合，既是可弹奏的乐器，也是极具个性的手工工艺品。",
+      "basePrice": 2000,
+      "basePeople": 15,
+      "perExtraPerson": 133,
+      "tiers": [],
+      "minPeople": 10,
+      "minPeopleRaw": "10",
+      "seasonal": false,
+      "priceStatus": "pending",
+      "issues": []
+    },
+    {
+      "id": "thm_19",
+      "seq": 19,
+      "name": "虞美人夏日草编包",
+      "description": "仿真花装饰草编包采用天然草编基底 + 手工花艺装饰工艺制作。包身精选优质天然草丝，经晾晒、软化、防霉处理后，以传统经纬交错编织法手工成型，纹路均匀细密，包体挺括轻盈、结实耐用。",
+      "basePrice": 2000,
+      "basePeople": 15,
+      "perExtraPerson": 133,
+      "tiers": [],
+      "minPeople": 15,
+      "minPeopleRaw": "15",
+      "seasonal": false,
+      "priceStatus": "pending",
+      "issues": []
+    },
+    {
+      "id": "thm_20",
+      "seq": 20,
+      "name": "押花台灯",
+      "description": "押花台灯将天然押花工艺与灯具制作完美融合，是集植物标本、手工装饰、照明美学于一体的文艺工艺台灯。",
+      "basePrice": 2000,
+      "basePeople": 15,
+      "perExtraPerson": 133,
+      "tiers": [],
+      "minPeople": 15,
+      "minPeopleRaw": "15",
+      "seasonal": false,
+      "priceStatus": "pending",
+      "issues": []
+    }
+  ],
+  "districts": [
+    {
+      "id": "dst_a",
+      "name": "片区 A（示例）",
+      "monthlyTarget": 80000,
+      "note": "示例数据，等真实片区表替换"
+    },
+    {
+      "id": "dst_b",
+      "name": "片区 B（示例）",
+      "monthlyTarget": 70000,
+      "note": "示例数据，等真实片区表替换"
+    },
+    {
+      "id": "dst_c",
+      "name": "片区 C（示例）",
+      "monthlyTarget": 50000,
+      "note": "示例数据，等真实片区表替换"
+    }
+  ],
+  "branches": [
+    {
+      "id": "dst_a_br1",
+      "name": "天河示例支行 A1",
+      "districtId": "dst_a",
+      "address": "天河示例路 8 号",
+      "envShotCount": 0,
+      "isDemo": true
+    },
+    {
+      "id": "dst_a_br2",
+      "name": "天河示例支行 A2",
+      "districtId": "dst_a",
+      "address": "天河示例路 16 号",
+      "envShotCount": 0,
+      "isDemo": true
+    },
+    {
+      "id": "dst_a_br3",
+      "name": "天河示例支行 A3",
+      "districtId": "dst_a",
+      "address": "天河示例路 24 号",
+      "envShotCount": 0,
+      "isDemo": true
+    },
+    {
+      "id": "dst_a_br4",
+      "name": "天河示例支行 A4",
+      "districtId": "dst_a",
+      "address": "天河示例路 32 号",
+      "envShotCount": 0,
+      "isDemo": true
+    },
+    {
+      "id": "dst_b_br1",
+      "name": "越秀示例支行 B1",
+      "districtId": "dst_b",
+      "address": "越秀示例路 8 号",
+      "envShotCount": 0,
+      "isDemo": true
+    },
+    {
+      "id": "dst_b_br2",
+      "name": "越秀示例支行 B2",
+      "districtId": "dst_b",
+      "address": "越秀示例路 16 号",
+      "envShotCount": 0,
+      "isDemo": true
+    },
+    {
+      "id": "dst_b_br3",
+      "name": "越秀示例支行 B3",
+      "districtId": "dst_b",
+      "address": "越秀示例路 24 号",
+      "envShotCount": 0,
+      "isDemo": true
+    },
+    {
+      "id": "dst_b_br4",
+      "name": "越秀示例支行 B4",
+      "districtId": "dst_b",
+      "address": "越秀示例路 32 号",
+      "envShotCount": 0,
+      "isDemo": true
+    },
+    {
+      "id": "dst_c_br1",
+      "name": "海珠示例支行 C1",
+      "districtId": "dst_c",
+      "address": "海珠示例路 8 号",
+      "envShotCount": 0,
+      "isDemo": true
+    },
+    {
+      "id": "dst_c_br2",
+      "name": "海珠示例支行 C2",
+      "districtId": "dst_c",
+      "address": "海珠示例路 16 号",
+      "envShotCount": 0,
+      "isDemo": true
+    },
+    {
+      "id": "dst_c_br3",
+      "name": "海珠示例支行 C3",
+      "districtId": "dst_c",
+      "address": "海珠示例路 24 号",
+      "envShotCount": 0,
+      "isDemo": true
+    },
+    {
+      "id": "dst_c_br4",
+      "name": "海珠示例支行 C4",
+      "districtId": "dst_c",
+      "address": "海珠示例路 32 号",
+      "envShotCount": 0,
+      "isDemo": true
+    }
+  ],
+  "batches": [],
+  "evidence": [],
+  "standard": null
+}
